@@ -1,0 +1,26 @@
+{
+  "name": "pm3-studio",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.95.0",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5",
+    "vitest": "^4.1.12",
+    "vue-tsc": "^3.4.4"
+  }
+}

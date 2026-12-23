@@ -1,0 +1,12 @@
+[package]
+name = "pm3-studio"
+version = "2.0.0-alpha.1"
+description = "PM3 Studio desktop workspace"
+license = "GPL-3.0-only"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+tauri = "2"
